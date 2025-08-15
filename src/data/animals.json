@@ -1,0 +1,1982 @@
+[
+  {
+    "name": {
+      "en": "Lion",
+      "it": "Leone"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Savanna",
+        "it": "Savana"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Majestic mane",
+        "it": "Criniera maestosa"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Elephant",
+      "it": "Elefante"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Savanna",
+        "it": "Savana"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Long trunk",
+        "it": "Lunga proboscide"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Tiger",
+      "it": "Tigre"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Black stripes",
+        "it": "Strisce nere"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Giraffe",
+      "it": "Giraffa"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Savanna",
+        "it": "Savana"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Very long neck",
+        "it": "Collo molto lungo"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Zebra",
+      "it": "Zebra"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Black and white stripes",
+        "it": "Strisce bianche e nere"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Panda",
+      "it": "Panda"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Black and white fur",
+        "it": "Pelliccia bianca e nera"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Kangaroo",
+      "it": "Canguro"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Powerful hind legs",
+        "it": "Potenti zampe posteriori"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Penguin",
+      "it": "Pinguino"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Arctic",
+        "it": "Artico"
+      },
+      "diet": {
+        "en": "Piscivore",
+        "it": "Piscivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Cannot fly but excellent swimmer",
+        "it": "Non vola ma nuota benissimo"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Dolphin",
+      "it": "Delfino"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Piscivore",
+        "it": "Piscivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "High intelligence",
+        "it": "Alta intelligenza"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Cheetah",
+      "it": "Ghepardo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Savanna",
+        "it": "Savana"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Fastest land animal",
+        "it": "Animale terrestre più veloce"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Bear",
+      "it": "Orso"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Large size and strength",
+        "it": "Grandi dimensioni e forza"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Monkey",
+      "it": "Scimmia"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Excellent climber",
+        "it": "Eccellente arrampicatore"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Wolf",
+      "it": "Lupo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Pack hunting",
+        "it": "Caccia in branco"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Fox",
+      "it": "Volpe"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Cunning and intelligent",
+        "it": "Astuto e intelligente"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Rabbit",
+      "it": "Coniglio"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Long ears and fast hopping",
+        "it": "Orecchie lunghe e salti veloci"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Cat",
+      "it": "Gatto"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Excellent night vision",
+        "it": "Eccellente visione notturna"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Dog",
+      "it": "Cane"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Loyal companion",
+        "it": "Compagno fedele"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Horse",
+      "it": "Cavallo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Fast runner and strong",
+        "it": "Corridore veloce e forte"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Cow",
+      "it": "Mucca"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Produces milk",
+        "it": "Produce latte"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Pig",
+      "it": "Maiale"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Excellent sense of smell",
+        "it": "Eccellente olfatto"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Sheep",
+      "it": "Pecora"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Woolly coat",
+        "it": "Mantello lanoso"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Goat",
+      "it": "Capra"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Mountain",
+        "it": "Montagna"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Excellent climber",
+        "it": "Eccellente arrampicatore"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Duck",
+      "it": "Anatra"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Lake",
+        "it": "Lago"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Webbed feet",
+        "it": "Piedi palmati"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Chicken",
+      "it": "Pollo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Lays eggs",
+        "it": "Depone uova"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Fish",
+      "it": "Pesce"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Water",
+        "it": "Acqua"
+      },
+      "diet": {
+        "en": "Varies by species",
+        "it": "Varia per specie"
+      },
+      "most_distinctive_feature": {
+        "en": "Lives underwater",
+        "it": "Vive sott'acqua"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Bird",
+      "it": "Uccello"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Varies by species",
+        "it": "Varia per specie"
+      },
+      "most_distinctive_feature": {
+        "en": "Can fly",
+        "it": "Sa volare"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Snake",
+      "it": "Serpente"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "No legs, moves by slithering",
+        "it": "Senza zampe, si muove strisciando"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Turtle",
+      "it": "Tartaruga"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Hard shell",
+        "it": "Guscio duro"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Frog",
+      "it": "Rana"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Can jump and swim",
+        "it": "Sa saltare e nuotare"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Butterfly",
+      "it": "Farfalla"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Nectarivore",
+        "it": "Nettarivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Colorful wings",
+        "it": "Ali colorate"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Bee",
+      "it": "Ape"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Nectarivore",
+        "it": "Nettarivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Makes honey",
+        "it": "Produce miele"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Spider",
+      "it": "Ragno"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Spins webs",
+        "it": "Tesse ragnatele"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Ant",
+      "it": "Formica"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Lives in colonies",
+        "it": "Vive in colonie"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Ladybug",
+      "it": "Coccinella"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Red with black spots",
+        "it": "Rossa con macchie nere"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Dragonfly",
+      "it": "Libellula"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Four transparent wings",
+        "it": "Quattro ali trasparenti"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Whale",
+      "it": "Balena"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Varies by species",
+        "it": "Varia per specie"
+      },
+      "most_distinctive_feature": {
+        "en": "Largest animal on Earth",
+        "it": "Animale più grande della Terra"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Shark",
+      "it": "Squalo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Sharp teeth",
+        "it": "Denti affilati"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Octopus",
+      "it": "Polpo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Eight arms",
+        "it": "Otto braccia"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Crab",
+      "it": "Granchio"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Hard shell and claws",
+        "it": "Guscio duro e chele"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Lobster",
+      "it": "Aragosta"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Large claws",
+        "it": "Grandi chele"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Starfish",
+      "it": "Stella marina"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Five arms",
+        "it": "Cinque braccia"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Seahorse",
+      "it": "Cavalluccio marino"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Horse-like head",
+        "it": "Testa simile a un cavallo"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Jellyfish",
+      "it": "Medusa"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Transparent body",
+        "it": "Corpo trasparente"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Koala",
+      "it": "Koala"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Eats eucalyptus leaves",
+        "it": "Mangia foglie di eucalipto"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Leopard",
+      "it": "Leopardo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Spotted coat",
+        "it": "Mantello maculato"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Rhinoceros",
+      "it": "Rinoceronte"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Savanna",
+        "it": "Savana"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Horn on nose",
+        "it": "Corno sul naso"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Hippopotamus",
+      "it": "Ippopotamo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "River",
+        "it": "Fiume"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Large mouth",
+        "it": "Bocca grande"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Crocodile",
+      "it": "Coccodrillo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "River",
+        "it": "Fiume"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Powerful jaws",
+        "it": "Mascelle potenti"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Alligator",
+      "it": "Alligatore"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Swamp",
+        "it": "Palude"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Wide snout",
+        "it": "Muso largo"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Lizard",
+      "it": "Lucertola"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Can regrow tail",
+        "it": "Può rigenerare la coda"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Chameleon",
+      "it": "Camaleonte"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Changes color",
+        "it": "Cambia colore"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Iguana",
+      "it": "Iguana"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Spiny back",
+        "it": "Dorso spinoso"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Parrot",
+      "it": "Pappagallo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Can mimic sounds",
+        "it": "Sa imitare i suoni"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Eagle",
+      "it": "Aquila"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Mountain",
+        "it": "Montagna"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Excellent eyesight",
+        "it": "Vista eccellente"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Owl",
+      "it": "Gufo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Nocturnal hunter",
+        "it": "Cacciatore notturno"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Peacock",
+      "it": "Pavone"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Beautiful tail feathers",
+        "it": "Belle piume della coda"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Flamingo",
+      "it": "Fenicottero"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Lake",
+        "it": "Lago"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Pink color",
+        "it": "Colore rosa"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Swan",
+      "it": "Cigno"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Lake",
+        "it": "Lago"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Elegant and graceful",
+        "it": "Elegante e aggraziato"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Pelican",
+      "it": "Pellicano"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Piscivore",
+        "it": "Piscivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Large beak pouch",
+        "it": "Grande sacca del becco"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Seagull",
+      "it": "Gabbiano"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Ocean",
+        "it": "Oceano"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Scavenging behavior",
+        "it": "Comportamento spazzino"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Robin",
+      "it": "Pettirosso"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Red breast",
+        "it": "Petto rosso"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Sparrow",
+      "it": "Passero"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Small and common",
+        "it": "Piccolo e comune"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Woodpecker",
+      "it": "Picchio"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Pecks holes in trees",
+        "it": "Becca buchi negli alberi"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Hummingbird",
+      "it": "Colibrì"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Nectarivore",
+        "it": "Nettarivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Can hover in air",
+        "it": "Sa rimanere sospeso in aria"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Ostrich",
+      "it": "Struzzo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Savanna",
+        "it": "Savana"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Largest bird, cannot fly",
+        "it": "Uccello più grande, non vola"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Emu",
+      "it": "Emù"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Second largest bird",
+        "it": "Secondo uccello più grande"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Kiwi",
+      "it": "Kiwi"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Flightless with long beak",
+        "it": "Non vola e ha becco lungo"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Toucan",
+      "it": "Tucano"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Rainforest",
+        "it": "Foresta pluviale"
+      },
+      "diet": {
+        "en": "Frugivore",
+        "it": "Frugivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Large colorful beak",
+        "it": "Grande becco colorato"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Vulture",
+      "it": "Avvoltoio"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Scavenger",
+        "it": "Spazzino"
+      },
+      "most_distinctive_feature": {
+        "en": "Feeds on carrion",
+        "it": "Si nutre di carogne"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Hawk",
+      "it": "Falco"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Sharp talons",
+        "it": "Artigli affilati"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Falcon",
+      "it": "Falcone"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Fast diving speed",
+        "it": "Velocità di picchiata elevata"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Crane",
+      "it": "Gru"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Long legs and neck",
+        "it": "Zampe e collo lunghi"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Stork",
+      "it": "Cicogna"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Carnivore",
+        "it": "Carnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Long beak and legs",
+        "it": "Becco e zampe lunghe"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Heron",
+      "it": "Airone"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Piscivore",
+        "it": "Piscivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Patient fishing",
+        "it": "Pesca paziente"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Kingfisher",
+      "it": "Martin pescatore"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "River",
+        "it": "Fiume"
+      },
+      "diet": {
+        "en": "Piscivore",
+        "it": "Piscivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Dives for fish",
+        "it": "Si tuffa per pescare"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Magpie",
+      "it": "Gazza"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Black and white plumage",
+        "it": "Piumaggio bianco e nero"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Crow",
+      "it": "Corvo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Very intelligent",
+        "it": "Molto intelligente"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Raven",
+      "it": "Corvo imperiale"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Larger than crow",
+        "it": "Più grande del corvo"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Jay",
+      "it": "Ghiandaia"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Stores acorns",
+        "it": "Conserva ghiande"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Cardinal",
+      "it": "Cardinale"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Bright red color",
+        "it": "Colore rosso brillante"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Canary",
+      "it": "Canarino"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Beautiful song",
+        "it": "Canto melodioso"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Finch",
+      "it": "Fringuello"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Small seed-eating bird",
+        "it": "Piccolo uccello mangia-semi"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Goldfinch",
+      "it": "Cardellino"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Yellow and black markings",
+        "it": "Segni gialli e neri"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Nightingale",
+      "it": "Usignolo"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Sings at night",
+        "it": "Canta di notte"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Swallow",
+      "it": "Rondine"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Catches insects in flight",
+        "it": "Cattura insetti in volo"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Martin",
+      "it": "Balestruccio"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Builds mud nests",
+        "it": "Costruisce nidi di fango"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Swift",
+      "it": "Rondone"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Insectivore",
+        "it": "Insettivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Spends most time flying",
+        "it": "Passa la maggior parte del tempo volando"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Pigeon",
+      "it": "Piccione"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Common in cities",
+        "it": "Comune nelle città"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Dove",
+      "it": "Colomba"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Various habitats",
+        "it": "Vari habitat"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Symbol of peace",
+        "it": "Simbolo di pace"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Quail",
+      "it": "Quaglia"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Grassland",
+        "it": "Prateria"
+      },
+      "diet": {
+        "en": "Granivore",
+        "it": "Granivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Ground-dwelling bird",
+        "it": "Uccello che vive a terra"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Pheasant",
+      "it": "Fagiano"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Long tail feathers",
+        "it": "Lunghe piume della coda"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Turkey",
+      "it": "Tacchino"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Forest",
+        "it": "Foresta"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Fan-shaped tail",
+        "it": "Coda a ventaglio"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Goose",
+      "it": "Oca"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Lake",
+        "it": "Lago"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Migrates in V formation",
+        "it": "Migra in formazione a V"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Mallard",
+      "it": "Germano reale"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Lake",
+        "it": "Lago"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Green head in males",
+        "it": "Testa verde nei maschi"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Teal",
+      "it": "Alzavola"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Small dabbling duck",
+        "it": "Piccola anatra tuffatrice"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Widgeon",
+      "it": "Fischione"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Herbivore",
+        "it": "Erbivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Grazes on land",
+        "it": "Pascola sulla terra"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Pintail",
+      "it": "Codone"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Long pointed tail",
+        "it": "Coda lunga e appuntita"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Shoveler",
+      "it": "Mestolone"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Wetland",
+        "it": "Zona umida"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+        "en": "Large spoon-shaped bill",
+        "it": "Grande becco a forma di cucchiaio"
+      }
+    }
+  },
+  {
+    "name": {
+      "en": "Pochard",
+      "it": "Moriglione"
+    },
+    "characteristics": {
+      "habitat": {
+        "en": "Lake",
+        "it": "Lago"
+      },
+      "diet": {
+        "en": "Omnivore",
+        "it": "Onnivoro"
+      },
+      "most_distinctive_feature": {
+         "en": "Diving duck",
+         "it": "Anatra tuffatrice"
+       }
+     }
+   }
+]
